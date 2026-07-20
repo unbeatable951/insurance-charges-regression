@@ -46,9 +46,9 @@ insurance pricing.
 
 | Metric | Value |
 |---|---|
-| MAE  | $4,177.05 |
+| MAE  | 4,177.05 |
 | MSE  | 35,478,020.68 |
-| RMSE | $5,956.34 |
+| RMSE | 5,956.34 |
 | R² Score | 0.8069 |
 
 **Learned coefficients (sorted by magnitude):**
